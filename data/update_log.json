@@ -480,5 +480,23 @@
         "source": "Quandela"
       }
     ]
+  },
+  {
+    "timestamp": "2026-11-30T20:54:38.553954+00:00",
+    "sources_checked": {
+      "company_pages": 25,
+      "wikipedia": true,
+      "news_articles": 20,
+      "arxiv_papers": 30
+    },
+    "potential_changes": [
+      {
+        "company": "QuEra",
+        "field": "qubits",
+        "current": "3000+",
+        "detected": "10000",
+        "source": "QuEra"
+      }
+    ]
   }
 ]

@@ -24,15 +24,14 @@ INFO: Fetching QuiX (https://www.quixquantum.com/)
 INFO: Fetching SQC (https://www.sqc.com.au/)
 INFO: Fetching Photonic (https://photonic.com/)
 INFO: Fetching Quantum Motion (https://quantummotion.com/)
-WARNING: Failed to fetch https://quantummotion.com/: Remote end closed connection without response
 INFO: Fetching Q-Brilliance (https://qbrilliance.com/)
 INFO: Fetching planqc (https://planqc.eu/)
 INFO: Fetching SpinQ (https://www.spinquanta.com/)
 INFO: Fetching Oxford Ionics (https://www.oxionics.com/)
-INFO: Fetched 24 company pages
+INFO: Fetched 25 company pages
 INFO: 
 --- Wikipedia ---
-INFO: Wikipedia text length: 45745 chars
+INFO: Wikipedia text length: 46252 chars
 INFO: 
 --- News feeds ---
 INFO: Fetched 20 news articles
@@ -44,41 +43,39 @@ INFO:
 INFO: 
 Potential updates detected:
 INFO:   QuEra: qubits 3000+ -> 10000 (source: QuEra)
-INFO:   Photonic: qubits Few -> 12 (source: Quandela)
-INFO:   Photonic: qubits Few -> 12 (source: Quandela)
 INFO: 
 NOTE: These are heuristic detections. Review before applying. Update data/hardware_data.json manually or via PR review.
 INFO: 
 --- Recent quantum hardware news (for manual review) ---
-INFO:   [Mon, 23 No] QuEra Joins $12 Million DOE Project on AI-Designed Quantum Error Correction
-INFO:   [Mon, 23 No] UNM Hosts First Quantum Industry Day in New Mexico
-INFO:   [Mon, 23 No] CyberRidge Selected for The Lucrative EIC Award For Innovation In Quantum Security
-INFO:   [Mon, 23 No] Xairos Appoints Armen Minasian to Board of Advisors
-INFO:   [Mon, 23 No] CQC, CO.LAB and Outset Ventures Partner to Accelerate Quantum Commercialization
-INFO:   [Mon, 23 No] Q.security Launches With $11.5 Million From Castle Island Ventures, New York Life Ventures and Coinbase Ventures
-INFO:   [Mon, 23 No] planqc Expands Into the UK With New Cambridge Site
-INFO:   [Mon, 23 No] Microsoft Builds Israeli Team to Help Companies Prepare for Quantum Threats
-INFO:   [Mon, 23 No] Rotonium Unveils a Quantum Computer That Operates at Room Temperature
-INFO:   [Mon, 23 No] Aalborg University Buys Quantum Computer to Train Engineers
-INFO:   [Sat, 21 No] Sorbonne Université and Qubit Pharmaceuticals Introduce VULCAN Hybrid Framework for Scalable Quantum Chemistry
-INFO:   [Sat, 21 No] Qubit Pharmaceuticals and Sorbonne Université Develop Polynomial-Time Lie Algebra Generator Pool Construction for Quantum Chemistry
-INFO:   [Sat, 21 No] Qubit Pharmaceuticals, Sorbonne Université, and Q-CTRL Demonstrate 3D Protein Hydration-Site Prediction on IBM Heron Processors
-INFO:   [Sat, 21 No] QuEra, Harvard, and UMD Researchers Develop Polynomial-Time Classical Benchmarking for Non-Clifford Fault-Tolerant Circuits
-INFO:   [Sat, 21 No] Harvard, QuEra, and Caltech Design Single-Shot Magic State Factories for Quantum LDPC Codes with 10–40x Lower Overhead
+INFO:   [Mon, 30 No] SEALSQ to Discuss Quantum Infrastructure at Maxim Group Conference
+INFO:   [Mon, 30 No] Riverlane Raises $140 Million in Series D Funding
+INFO:   [Mon, 30 No] French National Quantum Update: November 2026
+INFO:   [Mon, 30 No] Thales Alenia Space Advances Europe&#8217;s Quantum Satellite Communications Project
+INFO:   [Mon, 30 No] Laser Heating Reveals Stress in Silicon Nanowires That Could Host Qubits
+INFO:   [Fri, 27 No] Quantum Computing 101: Can a Cat be Alive and Dead at The Same Time?
+INFO:   [Fri, 27 No] Gyeonggi Province Holds Forum on Quantum and Semiconductor Industry Cooperation
+INFO:   [Fri, 27 No] Equal1 Selected to Advance in EIC STEP Scale Up Program For Potential Equity Investment of up to €30 Million
+INFO:   [Fri, 27 No] Guest Post: The Encryption Upgrade Needs a Backup Plan
+INFO:   [Fri, 27 No] Ethereum Plans Shift to Hash-Based Signatures for Post-Quantum Security
+INFO:   [Mon, 30 No] Two Research Teams Achieve Beyond-Break-Even Autonomous Quantum Error Correction in 3D Microwave Cavities
+INFO:   [Sun, 29 No] USTC Demonstrates 123-Qubit Ultracold-Atom Optical Lattice Processor Using Spin-Selective Orbit Qubits
+INFO:   [Sun, 29 No] University of Bristol Proposes Ancilla-Assisted Dispersive Readout to Cut Transmon Measurement Times by 40%
+INFO:   [Sun, 29 No] IIT Jodhpur Researcher Introduces Physics-Based Zero-Day Attack Monitor for Quantum Key Distribution
+INFO:   [Sun, 29 No] Fraunhofer IKS and Munich Researchers Quantify End-to-End Crossover Limits for Quantum-Enhanced Neural Network Training
 INFO: 
 --- Recent arxiv papers ---
-INFO:   [2026-11-19] When the Noise Gets Noisy: Quantum Error Correction with Disordered Noise and Misinformed Decoding
-INFO:   [2026-11-19] Optimal Error corrected Hamiltonian estimation with nuisance parameters
-INFO:   [2026-11-19] Scaling classical hardware for accurate real-time quantum error correction
-INFO:   [2026-11-19] Non-Binary Detector Error Models
-INFO:   [2026-11-19] Quantum Zeno Effect with a Superposed Measurement Schedule in Relational Time
-INFO:   [2026-11-19] The Price of an Explanation: What Demanding Verifiable Artifacts Costs, and What It Buys Back
-INFO:   [2026-11-19] Evolving Decoding Algorithms for Quantum Error Correction
-INFO:   [2026-11-19] Optimal Impure $(r,δ)$-Quantum Locally Recoverable Codes with Explicit Minimum Localities
-INFO:   [2026-11-19] Parallel transversal entangling gates for fault-tolerant trapped-ion quantum computing
-INFO:   [2026-11-19] Syndrome-based Calibration Using Gate-Error Amplification
+INFO:   [2026-11-27] Weight-$6$ Generalized Bicycle Codes with Growing Dimension and Minimum Distance
+INFO:   [2026-11-27] Asymmetric quantum codes in the subfield metric
+INFO:   [2026-11-27] Analog preparation of absolutely maximally entangled states
+INFO:   [2026-11-27] Testing stemmata against the evidence: Exact optimisation, evidence maps and Bédier's question
+INFO:   [2026-11-27] Algebraic Framework and Optimal Thresholds for Topological Codes in Spacetime
+INFO:   [2026-11-27] Topological protection in the collisional gates using qubit doublons
+INFO:   [2026-11-27] Two-Cooper-pair Josephson junction from Cooper-pair splitting
+INFO:   [2026-11-27] End-to-End Quantum Machine Learning for Thermoelectric Materials: Projected Features, Anchored Classifiers, and Real-Hardware Demonstration
+INFO:   [2026-11-27] Quantum impurity solver for DFT+DMFT: real-frequency spectral function of Fe-heme on a trapped-ion quantum processor
+INFO:   [2026-11-27] Agent-Based Autonomous Calibration and Control of a Neutral-Atom Quantum Processor
 INFO: 
 Update log saved to /home/runner/work/quantum_hardware_systems/quantum_hardware_systems/data/update_log.json
-INFO: hardware_data.json last_updated set to 2026-11-23
+INFO: hardware_data.json last_updated set to 2026-11-30
 INFO: 
 README.md regenerated
