@@ -32,7 +32,7 @@ INFO: Fetching Oxford Ionics (https://www.oxionics.com/)
 INFO: Fetched 24 company pages
 INFO: 
 --- Wikipedia ---
-INFO: Wikipedia text length: 45745 chars
+INFO: Wikipedia text length: 46252 chars
 INFO: 
 --- News feeds ---
 INFO: Fetched 20 news articles
@@ -45,40 +45,39 @@ INFO:
 Potential updates detected:
 INFO:   QuEra: qubits 3000+ -> 10000 (source: QuEra)
 INFO:   Photonic: qubits Few -> 12 (source: Quandela)
-INFO:   Photonic: qubits Few -> 12 (source: Quandela)
 INFO: 
 NOTE: These are heuristic detections. Review before applying. Update data/hardware_data.json manually or via PR review.
 INFO: 
 --- Recent quantum hardware news (for manual review) ---
-INFO:   [Mon, 23 No] QuEra Joins $12 Million DOE Project on AI-Designed Quantum Error Correction
-INFO:   [Mon, 23 No] UNM Hosts First Quantum Industry Day in New Mexico
-INFO:   [Mon, 23 No] CyberRidge Selected for The Lucrative EIC Award For Innovation In Quantum Security
-INFO:   [Mon, 23 No] Xairos Appoints Armen Minasian to Board of Advisors
-INFO:   [Mon, 23 No] CQC, CO.LAB and Outset Ventures Partner to Accelerate Quantum Commercialization
-INFO:   [Mon, 23 No] Q.security Launches With $11.5 Million From Castle Island Ventures, New York Life Ventures and Coinbase Ventures
-INFO:   [Mon, 23 No] planqc Expands Into the UK With New Cambridge Site
-INFO:   [Mon, 23 No] Microsoft Builds Israeli Team to Help Companies Prepare for Quantum Threats
-INFO:   [Mon, 23 No] Rotonium Unveils a Quantum Computer That Operates at Room Temperature
-INFO:   [Mon, 23 No] Aalborg University Buys Quantum Computer to Train Engineers
-INFO:   [Sat, 21 No] Sorbonne Université and Qubit Pharmaceuticals Introduce VULCAN Hybrid Framework for Scalable Quantum Chemistry
-INFO:   [Sat, 21 No] Qubit Pharmaceuticals and Sorbonne Université Develop Polynomial-Time Lie Algebra Generator Pool Construction for Quantum Chemistry
-INFO:   [Sat, 21 No] Qubit Pharmaceuticals, Sorbonne Université, and Q-CTRL Demonstrate 3D Protein Hydration-Site Prediction on IBM Heron Processors
-INFO:   [Sat, 21 No] QuEra, Harvard, and UMD Researchers Develop Polynomial-Time Classical Benchmarking for Non-Clifford Fault-Tolerant Circuits
-INFO:   [Sat, 21 No] Harvard, QuEra, and Caltech Design Single-Shot Magic State Factories for Quantum LDPC Codes with 10–40x Lower Overhead
+INFO:   [Mon, 07 De] Inside Texas A&#038;M’s Quantum Revolution
+INFO:   [Mon, 07 De] KQC Korea and KEPCO KDN Sign MoU on Quantum Security and Computing
+INFO:   [Mon, 07 De] Pasqal Integrates Quantum Processors into qBraid Platform
+INFO:   [Mon, 07 De] Photonic Inc. and Maybell Target Scalable Cooling for Distributed Quantum Computing
+INFO:   [Mon, 07 De] QIZ Security Raises $19 Million in Team8-Led Series A
+INFO:   [Mon, 07 De] Nord Quantique More Than Doubles Series A to US$64 Million as Additional Investors Join
+INFO:   [Mon, 07 De] Rigetti Taps Anderon Foundry to Make Superconducting Quantum Chips
+INFO:   [Mon, 07 De] ORCA Computing Wins £11.8 Million UK Contract for Photonic Quantum Computer
+INFO:   [Mon, 07 De] Rosatom Plans 2027 Launch for National Quantum Computing Cloud
+INFO:   [Mon, 07 De] Phasecraft Selected as Algorithms Partner for Six ProQure Companies
+INFO:   [Mon, 07 De] Nine European QKD Developers Issue Joint Statement Urging Hybrid QKD and PQC Deployment for Digital Sovereignty
+INFO:   [Mon, 07 De] Quantum eMotion Launches Post-Quantum Cryptography Modernization Practice Following Plurilock Acquisition
+INFO:   [Mon, 07 De] Patero and Heptagon IT Partner on Cryptographic Discovery and Post-Quantum Migration for Public-Sector Agencies
+INFO:   [Mon, 07 De] NEC and QuEra Computing Sign MOU to Explore Hybrid AI and Neutral-Atom Quantum Applications
+INFO:   [Mon, 07 De] Anderon and Rigetti Computing Sign 300mm Wafer Manufacturing Agreement Following First Processor Tapeout
 INFO: 
 --- Recent arxiv papers ---
-INFO:   [2026-11-19] When the Noise Gets Noisy: Quantum Error Correction with Disordered Noise and Misinformed Decoding
-INFO:   [2026-11-19] Optimal Error corrected Hamiltonian estimation with nuisance parameters
-INFO:   [2026-11-19] Scaling classical hardware for accurate real-time quantum error correction
-INFO:   [2026-11-19] Non-Binary Detector Error Models
-INFO:   [2026-11-19] Quantum Zeno Effect with a Superposed Measurement Schedule in Relational Time
-INFO:   [2026-11-19] The Price of an Explanation: What Demanding Verifiable Artifacts Costs, and What It Buys Back
-INFO:   [2026-11-19] Evolving Decoding Algorithms for Quantum Error Correction
-INFO:   [2026-11-19] Optimal Impure $(r,δ)$-Quantum Locally Recoverable Codes with Explicit Minimum Localities
-INFO:   [2026-11-19] Parallel transversal entangling gates for fault-tolerant trapped-ion quantum computing
-INFO:   [2026-11-19] Syndrome-based Calibration Using Gate-Error Amplification
+INFO:   [2026-12-04] How to take the continuum limit of a gravity algebra
+INFO:   [2026-12-04] Spectral Recovery Learning for Measurement-Free Quantum Error Correction
+INFO:   [2026-12-04] Predicting when hybrid quantum models fail on hardware: a case study on quantum PDE solvers
+INFO:   [2026-12-04] Gate-based Majorana braiding: Quantum simulation and top-transmon proposal
+INFO:   [2026-12-04] An Efficient Python Implementation of the Truncated Davidson Method for Ground- and Excited-State CI Calculations
+INFO:   [2026-12-04] Hardware-Aware Scheduling and Resource Estimates with qLDPC Codes on Neutral-Atom Arrays
+INFO:   [2026-12-04] SynQBench: Hardware-Grounded Synthetic Benchmarks for Neural Quantum Error Correction Decoders
+INFO:   [2026-12-04] Agent Is All You Need: An Adaptive Learner for Code Distance Certification at Scale
+INFO:   [2026-12-04] Optimal Control of Spin Qubit Shuttling in Silicon Devices
+INFO:   [2026-12-03] Near-optimal learning of observable dynamics in digital quantum simulation
 INFO: 
 Update log saved to /home/runner/work/quantum_hardware_systems/quantum_hardware_systems/data/update_log.json
-INFO: hardware_data.json last_updated set to 2026-11-23
+INFO: hardware_data.json last_updated set to 2026-12-07
 INFO: 
 README.md regenerated
