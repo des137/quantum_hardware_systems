@@ -24,15 +24,14 @@ INFO: Fetching QuiX (https://www.quixquantum.com/)
 INFO: Fetching SQC (https://www.sqc.com.au/)
 INFO: Fetching Photonic (https://photonic.com/)
 INFO: Fetching Quantum Motion (https://quantummotion.com/)
-WARNING: Failed to fetch https://quantummotion.com/: Remote end closed connection without response
 INFO: Fetching Q-Brilliance (https://qbrilliance.com/)
 INFO: Fetching planqc (https://planqc.eu/)
 INFO: Fetching SpinQ (https://www.spinquanta.com/)
 INFO: Fetching Oxford Ionics (https://www.oxionics.com/)
-INFO: Fetched 24 company pages
+INFO: Fetched 25 company pages
 INFO: 
 --- Wikipedia ---
-INFO: Wikipedia text length: 45745 chars
+INFO: Wikipedia text length: 46490 chars
 INFO: 
 --- News feeds ---
 INFO: Fetched 20 news articles
@@ -45,40 +44,39 @@ INFO:
 Potential updates detected:
 INFO:   QuEra: qubits 3000+ -> 10000 (source: QuEra)
 INFO:   Photonic: qubits Few -> 12 (source: Quandela)
-INFO:   Photonic: qubits Few -> 12 (source: Quandela)
 INFO: 
 NOTE: These are heuristic detections. Review before applying. Update data/hardware_data.json manually or via PR review.
 INFO: 
 --- Recent quantum hardware news (for manual review) ---
-INFO:   [Mon, 23 No] QuEra Joins $12 Million DOE Project on AI-Designed Quantum Error Correction
-INFO:   [Mon, 23 No] UNM Hosts First Quantum Industry Day in New Mexico
-INFO:   [Mon, 23 No] CyberRidge Selected for The Lucrative EIC Award For Innovation In Quantum Security
-INFO:   [Mon, 23 No] Xairos Appoints Armen Minasian to Board of Advisors
-INFO:   [Mon, 23 No] CQC, CO.LAB and Outset Ventures Partner to Accelerate Quantum Commercialization
-INFO:   [Mon, 23 No] Q.security Launches With $11.5 Million From Castle Island Ventures, New York Life Ventures and Coinbase Ventures
-INFO:   [Mon, 23 No] planqc Expands Into the UK With New Cambridge Site
-INFO:   [Mon, 23 No] Microsoft Builds Israeli Team to Help Companies Prepare for Quantum Threats
-INFO:   [Mon, 23 No] Rotonium Unveils a Quantum Computer That Operates at Room Temperature
-INFO:   [Mon, 23 No] Aalborg University Buys Quantum Computer to Train Engineers
-INFO:   [Sat, 21 No] Sorbonne Université and Qubit Pharmaceuticals Introduce VULCAN Hybrid Framework for Scalable Quantum Chemistry
-INFO:   [Sat, 21 No] Qubit Pharmaceuticals and Sorbonne Université Develop Polynomial-Time Lie Algebra Generator Pool Construction for Quantum Chemistry
-INFO:   [Sat, 21 No] Qubit Pharmaceuticals, Sorbonne Université, and Q-CTRL Demonstrate 3D Protein Hydration-Site Prediction on IBM Heron Processors
-INFO:   [Sat, 21 No] QuEra, Harvard, and UMD Researchers Develop Polynomial-Time Classical Benchmarking for Non-Clifford Fault-Tolerant Circuits
-INFO:   [Sat, 21 No] Harvard, QuEra, and Caltech Design Single-Shot Magic State Factories for Quantum LDPC Codes with 10–40x Lower Overhead
+INFO:   [Mon, 14 De] QuamCore Secures $34 Million in Series A-1 Funding
+INFO:   [Mon, 14 De] Sheffield Team Receives £500,000 Grant for Quantum Chip Security Research
+INFO:   [Mon, 14 De] C12 Reports Three Advances in Carbon Nanotube Quantum Computing
+INFO:   [Mon, 14 De] Quantum Art Develops Compiler to Reduce Clifford Operations to Four Gates or Fewer
+INFO:   [Mon, 14 De] Qedma Introduces Banana Codes for Quantum Error Correction
+INFO:   [Mon, 14 De] Cat Qubits Could Reduce Hardware Needs for Quantum Chemistry Calculations by Up to 39 Times
+INFO:   [Mon, 14 De] Of Runways and Roadmaps: Quantum Computing Companies Could Face Funding Gap Between Technical Advances and Commercial Payoffs, Study Finds
+INFO:   [Mon, 14 De] Egypt Reveals National Quantum Strategy, Targets Regional Leadership by 2030
+INFO:   [Mon, 14 De] Xanadu Appoints Former SkyWater CFO Steve Manko
+INFO:   [Mon, 14 De] UAE Cyber Security Council Partners with QuantumGate and CPX on PQC Migration
+INFO:   [Tue, 15 De] C12 Reports Three Carbon Nanotube Spin-Qubit Milestones and Exits France’s PROQCIMA Program
+INFO:   [Tue, 15 De] Merlin Cyber and Keyfactor Partner to Bring Automated Cryptographic Discovery and Crypto-Agility to U.S. Federal Agencies
+INFO:   [Tue, 15 De] Confidencial Launches PQC Accelerator Package and Practical Playbook for Document-Level Post-Quantum Protection
+INFO:   [Mon, 14 De] Microsoft Selected as Quantum Software Provider for New Mexico Logical Qubit Initiative
+INFO:   [Mon, 14 De] Podcast with Callum Stewart, Principal at Bullhound Capital
 INFO: 
 --- Recent arxiv papers ---
-INFO:   [2026-11-19] When the Noise Gets Noisy: Quantum Error Correction with Disordered Noise and Misinformed Decoding
-INFO:   [2026-11-19] Optimal Error corrected Hamiltonian estimation with nuisance parameters
-INFO:   [2026-11-19] Scaling classical hardware for accurate real-time quantum error correction
-INFO:   [2026-11-19] Non-Binary Detector Error Models
-INFO:   [2026-11-19] Quantum Zeno Effect with a Superposed Measurement Schedule in Relational Time
-INFO:   [2026-11-19] The Price of an Explanation: What Demanding Verifiable Artifacts Costs, and What It Buys Back
-INFO:   [2026-11-19] Evolving Decoding Algorithms for Quantum Error Correction
-INFO:   [2026-11-19] Optimal Impure $(r,δ)$-Quantum Locally Recoverable Codes with Explicit Minimum Localities
-INFO:   [2026-11-19] Parallel transversal entangling gates for fault-tolerant trapped-ion quantum computing
-INFO:   [2026-11-19] Syndrome-based Calibration Using Gate-Error Amplification
+INFO:   [2026-12-12] Quantum Information Advantage in Store-and-Query Problems on Superconducting Quantum Processors
+INFO:   [2026-12-12] The minimum distance of double circulant cubic residue codes
+INFO:   [2026-12-12] A Continuously Reloaded Alkali--Alkaline-Earth Atom Array
+INFO:   [2026-12-11] Optimal bounds on permutation-invariant quantum error-correcting codes
+INFO:   [2026-12-11] Fully autonomous tuning of a modular spin qubit tile
+INFO:   [2026-12-11] PyQuantumKit: Portable quantum programming across heterogeneous software stacks and hardware architectures
+INFO:   [2026-12-11] A Model-Free, Data-Driven Causal Graph Framework for Characterization and Calibration of Superconducting Quantum Chips
+INFO:   [2026-12-11] OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics
+INFO:   [2026-12-11] Universal $π/2$ composite pulses
+INFO:   [2026-12-11] Anchored Block Gibbs Denoising of Utility-Scale Instantaneous Quantum Polynomial Circuits
 INFO: 
 Update log saved to /home/runner/work/quantum_hardware_systems/quantum_hardware_systems/data/update_log.json
-INFO: hardware_data.json last_updated set to 2026-11-23
+INFO: hardware_data.json last_updated set to 2026-12-15
 INFO: 
 README.md regenerated
