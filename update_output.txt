@@ -48,35 +48,35 @@ INFO:
 NOTE: These are heuristic detections. Review before applying. Update data/hardware_data.json manually or via PR review.
 INFO: 
 --- Recent quantum hardware news (for manual review) ---
-INFO:   [Mon, 14 De] QuamCore Secures $34 Million in Series A-1 Funding
-INFO:   [Mon, 14 De] Sheffield Team Receives £500,000 Grant for Quantum Chip Security Research
-INFO:   [Mon, 14 De] C12 Reports Three Advances in Carbon Nanotube Quantum Computing
-INFO:   [Mon, 14 De] Quantum Art Develops Compiler to Reduce Clifford Operations to Four Gates or Fewer
-INFO:   [Mon, 14 De] Qedma Introduces Banana Codes for Quantum Error Correction
-INFO:   [Mon, 14 De] Cat Qubits Could Reduce Hardware Needs for Quantum Chemistry Calculations by Up to 39 Times
-INFO:   [Mon, 14 De] Of Runways and Roadmaps: Quantum Computing Companies Could Face Funding Gap Between Technical Advances and Commercial Payoffs, Study Finds
-INFO:   [Mon, 14 De] Egypt Reveals National Quantum Strategy, Targets Regional Leadership by 2030
-INFO:   [Mon, 14 De] Xanadu Appoints Former SkyWater CFO Steve Manko
-INFO:   [Mon, 14 De] UAE Cyber Security Council Partners with QuantumGate and CPX on PQC Migration
-INFO:   [Tue, 15 De] C12 Reports Three Carbon Nanotube Spin-Qubit Milestones and Exits France’s PROQCIMA Program
-INFO:   [Tue, 15 De] Merlin Cyber and Keyfactor Partner to Bring Automated Cryptographic Discovery and Crypto-Agility to U.S. Federal Agencies
-INFO:   [Tue, 15 De] Confidencial Launches PQC Accelerator Package and Practical Playbook for Document-Level Post-Quantum Protection
-INFO:   [Mon, 14 De] Microsoft Selected as Quantum Software Provider for New Mexico Logical Qubit Initiative
-INFO:   [Mon, 14 De] Podcast with Callum Stewart, Principal at Bullhound Capital
+INFO:   [Mon, 28 De] SEALSQ Earmarks $150 Million for U.S. Expansion and Quantum Investments
+INFO:   [Mon, 28 De] Where Is Quantum Headed in 2027? We Asked the Experts
+INFO:   [Mon, 28 De] Guest Post: Quantum Computing Predictions for 2027
+INFO:   [Sat, 26 De] Quantum computers keep breaking records. So why does a Los Alamos scientist call them “just toys”?
+INFO:   [Thu, 24 De] TQI&#8217;s Top Quantum Research Stories of 2026
+INFO:   [Thu, 24 De] The Conversation: The Quantum Internet is Coming – Here’s What it Will Do and Why We Need It
+INFO:   [Wed, 23 De] Researchers Connect More Than 100 Atoms to a Single Optical Fiber in Step Toward Quantum Networks
+INFO:   [Wed, 23 De] TQI&#8217;s Top Quantum Industry, Policy and Funding Stories of 2026
+INFO:   [Wed, 23 De] AUDC and Quantum Chain Sign MoU to Explore Quantum-Secure Stablecoins
+INFO:   [Tue, 22 De] From Submarine Detection to Stolen Data, Congressional Report Outlines China’s Growing Quantum Ambitions
+INFO:   [Sun, 27 De] Seoul Allocates KRW 63.1 Billion ($47.1M) Through 2030 for Industrial Quantum Adoption and Packaging Infrastructure
+INFO:   [Sun, 27 De] Srsti Quantum and SRMIST Unveil 10-Qubit Superconducting Processor in Amaravati, Target 65 Qubits in Mid-2027
+INFO:   [Sun, 27 De] USCC Urges Congress to Mandate Binding Federal Post-Quantum Cryptography Migration
+INFO:   [Sat, 26 De] Waseda, RIKEN, and NICT Couple Over 100 Individually Addressable Atoms to a Single Optical Nanofiber
+INFO:   [Tue, 22 De] 448th Supply Chain Management Wing, Quantum Research Sciences and IBM Achieve Historic Milestone: Deployment of the World’s First Commercial Quantum Computing Solution
 INFO: 
 --- Recent arxiv papers ---
-INFO:   [2026-12-12] Quantum Information Advantage in Store-and-Query Problems on Superconducting Quantum Processors
-INFO:   [2026-12-12] The minimum distance of double circulant cubic residue codes
-INFO:   [2026-12-12] A Continuously Reloaded Alkali--Alkaline-Earth Atom Array
-INFO:   [2026-12-11] Optimal bounds on permutation-invariant quantum error-correcting codes
-INFO:   [2026-12-11] Fully autonomous tuning of a modular spin qubit tile
-INFO:   [2026-12-11] PyQuantumKit: Portable quantum programming across heterogeneous software stacks and hardware architectures
-INFO:   [2026-12-11] A Model-Free, Data-Driven Causal Graph Framework for Characterization and Calibration of Superconducting Quantum Chips
-INFO:   [2026-12-11] OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics
-INFO:   [2026-12-11] Universal $π/2$ composite pulses
-INFO:   [2026-12-11] Anchored Block Gibbs Denoising of Utility-Scale Instantaneous Quantum Polynomial Circuits
+INFO:   [2026-12-24] Continuous Symmetry Breaking and Multi-partite Entanglement Witness
+INFO:   [2026-12-24] Hiding and Revealing Spatial Bath Correlations in Local Spectra via Quantum Interference
+INFO:   [2026-12-24] TimeLeap: Towards Real-Time Decoding of Atom Loss Using Revocable Belief Propagation
+INFO:   [2026-12-24] A broadband optical memory interconnect for reconfigurable neutral-atom processors
+INFO:   [2026-12-24] One Quantum Circuit, Two Hamiltonians: When Discretization Creates Integrability
+INFO:   [2026-12-24] Integrability breaking in quantum circuits: a quantum cellular automata testbed
+INFO:   [2026-12-24] Real-Time Dynamic Decoding for Fast Transversal Architectures
+INFO:   [2026-12-24] Logical performance of erasure-aware quantum memories with a native three-qubit Rydberg gate
+INFO:   [2026-12-24] Building fault-tolerant quantum computers: a systems roadmap
+INFO:   [2026-12-24] Tile Codes on Semi-Hyperbolic Tiles: High-Rate Quantum Codes on Fine-Grained Hyperbolic Lattices
 INFO: 
 Update log saved to /home/runner/work/quantum_hardware_systems/quantum_hardware_systems/data/update_log.json
-INFO: hardware_data.json last_updated set to 2026-12-15
+INFO: hardware_data.json last_updated set to 2026-12-28
 INFO: 
 README.md regenerated
